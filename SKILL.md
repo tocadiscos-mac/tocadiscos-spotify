@@ -1,9 +1,9 @@
 ---
-name: tocadiscos
+name: tocadiscos-spotify
 description: Instala o quita Tocadiscos, un diseño de tornamesa para la app de Spotify en Mac. Úsala cuando alguien pida personalizar Spotify, ponerle el diseño Tocadiscos, volver a ponerlo tras una actualización o dejar Spotify como estaba.
 ---
 
-# Tocadiscos
+# Tocadiscos Spotify
 
 Cambia el aspecto de Spotify para Mac con Spicetify. Los archivos están en esta misma carpeta.
 

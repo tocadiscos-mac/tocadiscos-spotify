@@ -1,4 +1,4 @@
-# Tocadiscos
+# Tocadiscos Spotify
 
 Una skill que convierte la app de Spotify para Mac en un tocadiscos.
 
@@ -30,7 +30,7 @@ Si falta un permiso, el instalador te dice cuál. Está explicado en [LEEME.txt]
 ## Usarlo como skill de Claude Code
 
 ```bash
-git clone https://github.com/tocadiscos-mac/tocadiscos.git ~/.claude/skills/tocadiscos
+git clone https://github.com/tocadiscos-mac/tocadiscos-spotify.git ~/.claude/skills/tocadiscos-spotify
 ```
 
 Después pídele a Claude: "ponle el diseño Tocadiscos a mi Spotify".
