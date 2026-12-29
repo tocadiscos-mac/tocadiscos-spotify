@@ -1,0 +1,51 @@
+TOCADISCOS
+Un diseño de tornamesa para Spotify en Mac.
+
+
+ANTES DE EMPEZAR
+- Necesitas una Mac con Spotify instalado desde spotify.com/download,
+  abierto al menos una vez y con tu sesión iniciada.
+- Está probado con Spotify 1.3.14 en una Mac con chip de Apple.
+  En otras versiones puede verse distinto. No funciona en Windows ni en celular.
+
+
+INSTALAR
+1. Descomprime el paquete y deja la carpeta en Descargas.
+2. Abre la app Terminal (Cmd + Espacio, escribe Terminal, Enter).
+3. Escribe  bash  y un espacio. Todavía no presiones Enter.
+4. Arrastra el archivo Instalar.command a la ventana de Terminal.
+5. Presiona Enter, lee lo que va a hacer y contesta  s
+
+Spotify se cierra unos segundos y se abre con el diseño nuevo.
+
+Si tu Mac pregunta si Terminal puede entrar a Descargas, acepta.
+
+Si tu Mac dice que Terminal quiere modificar apps, o el instalador te avisa
+que falta un permiso: Ajustes del Sistema > Privacidad y seguridad >
+Gestión de apps > activa Terminal. Cierra Terminal y repite los pasos.
+Al terminar puedes desactivar ese permiso.
+
+
+QUITAR
+Haz lo mismo con Quitar.command. Spotify vuelve a como estaba.
+Tu música, tus listas y tu cuenta no se tocan.
+
+
+SI SPOTIFY VUELVE A VERSE NORMAL
+Pasa cuando Spotify se actualiza. Ejecuta otra vez Instalar.command.
+
+
+QUÉ HACE EXACTAMENTE
+- Descarga Spicetify 2.46.7 de su página oficial en GitHub, solo si no lo
+  tienes, y comprueba que el archivo sea el correcto.
+- Copia el diseño (carpeta "tema") y cambia el aspecto de Spotify.
+- Cambia el ícono de Spotify.
+- No pide contraseñas ni envía datos tuyos. Todo se puede leer en los
+  archivos de esta carpeta.
+
+
+IMPORTANTE
+Este diseño no es oficial. No está hecho, aprobado ni relacionado con
+Spotify. Modifica la app de escritorio, algo que los términos de Spotify
+podrían no permitir. Úsalo bajo tu propia decisión.
+Spicetify es un proyecto independiente: https://github.com/spicetify/cli
